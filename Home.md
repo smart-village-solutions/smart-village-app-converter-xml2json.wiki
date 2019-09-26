@@ -1,1 +1,1 @@
-Welcome to the smart-village-app-converter-xml2json wiki!
+Ein speziell für die Daten der TMB zugeschnittener Converter, der die Daten an die [JSON to GraphQL API](https://github.com/ikuseiGmbH/smart-village-app-converter-json2graphql/wiki) sendet.
